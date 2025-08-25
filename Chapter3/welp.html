@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review</title>
+    <style>
+        body {
+            text-align: center;
+            margin: auto;
+        }
+        #imagen_centrada {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIVpSBl7MeL7KC2FeREs2IY3MirVnOzFMydA&s" alt="logo_welp" width="150px" class="imagen_centrada">
+    <section id="form">
+        <form action="" method="post" method="dialog">
+            <h1>Personal Information</h1>
+            <label for="first_name">First Name:</label>
+            <input type="text" name="first_name" id="first_name" placeholder="First Name" required>
+            <br><br>
+            <label for="last_name">Last Name:</label>
+            <input type="text" name="last_name" id="last_name" placeholder="Last Name" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Email" required>
+            <br><br>
+            <label for="number">Phone Number:</label>
+            <input type="tel" name="number" id="number" placeholder="Phone Number" required>
+            <br>
+            <h1>Review</h1>
+            <label for="item">Select the Product:</label>
+            <select name="item" id="item" required>
+                <option value="book">Book</option>
+                <option value="film">Film</option>
+                <option value="comic">Comic</option>
+                <option value="song">Song</option>
+                <option value="post">Post</option>
+            </select>
+            <br><br>
+            <label for="again">Would you try again:</label>
+            <input type="radio" name="again" value="yes" required> Yes
+            <input type="radio" name="again" value="no" required> No
+            <input type="radio" name="again" value="i_dont_" required> I don't know
+            <br><br>
+            <label for="rating">Rating:</label>
+            <input type="number" name="rating" id="rating" min="1" max="5" required>
+            <br><br>
+            <label for="comments">Comments:</label>
+            <br>
+            <textarea name="comments" id="comments" maxlength="250" row="10" cols="42" placeholder="Enter your Comments"></textarea>
+            <br><br>
+            <input type="submit" value="Send Review">
+        </form>
+    </section>
+</body>
+</html>

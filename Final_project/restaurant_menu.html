@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Soup Restaurant</title>
+    <style>
+        body {
+            text-align: center;
+            margin: auto;
+        }
+        header {
+            background-color: rgb(155, 152, 152);
+            padding: 20px;
+        }
+        img {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        li {
+            display: inline;
+        }
+
+        hr {
+            width: 95%;
+            color: chocolate;
+            margin: auto;
+        }
+        div {
+            background-color: #f0f0f0;
+        }
+        footer {
+            background-color: rgb(155, 152, 152);
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://www.shutterstock.com/image-vector/chicken-soup-cartoon-character-600nw-385892584.jpg" id="header-img" alt="logo_chiken_soup" width="100px">
+        <h1>Restaurant Chicken Soup</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Orden Form</a>
+        </nav>
+    </header>
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <p>Welcome to <b>Chicken Soup</b>, a restaurant dedicated to comfort, flavor, and tradition. We specialize in homemade-style dishes prepared with fresh ingredients and a touch of love in every recipe.
+            Our mission is to bring warmth to your table through authentic flavors and a cozy atmosphere. Whether you come for a hearty meal or a light bite, at <i>Chicken Soup</i> you will always feel at home.</p>
+            <hr>
+            <article id="foods">
+                <article id="fishes">
+                    <h3>Grilled Salmon with Lemon Butter Sauce</h3>
+                    <p>A tender salmon fillet grilled to perfection, served with a smooth lemon butter sauce that enhances its natural flavor. Accompanied by roasted 
+                    vegetables and herb-seasoned potatoes, it creates a balanced and healthy option. <br>
+                    This dish offers a delightful mix of freshness and richness, appealing to seafood lovers and those seeking a lighter meal. Its elegant presentation 
+                    and vibrant taste make it a favorite choice for both lunch and dinner.</p>
+                    <figure>
+                        <img src="https://umamidays.com/wp-content/uploads/2021/05/salmon-lemon-garlic-sauce.jpg" alt="Photo Grilled Salmon with Lemon Butter Sauce" width="500">
+                        <figcaption><i>Delicious Grilled Salmon with Lemon Butter Sauce</i></figcaption>
+                    </figure>
+                    <hr>
+                </article>
+                <article id="meat">
+                    <h3>Beef Tenderloin with Red Wine Reduction</h3>
+                    <p>Juicy beef tenderloin cooked to your preference, glazed with a rich red wine reduction. Served with creamy mashed potatoes and sautéed asparagus, every bite delivers flavor and comfort. <br>
+                    A classic dish that combines elegance with hearty satisfaction. Perfect for special occasions or for anyone who enjoys a premium cut of beef with refined flavor.</p>
+                    <figure>
+                        <img src="https://howtofeedaloon.com/wp-content/uploads/2021/12/beef-tenderloin-IG.jpg" alt=" Photo Beef Tenderloin with Red Wine Reduction" width="500">
+                        <figcaption><i>Delicious Beef Tenderloin with Red Wine Reduction</i></figcaption>
+                    </figure>
+                    <hr>
+                </article>
+                <article id="pasta">
+                    <h3>Creamy Chicken Alfredo Pasta</h3>
+                    <p>Tender chicken breast slices served over fettuccine pasta, tossed in a rich and creamy Alfredo sauce made with parmesan and butter. Finished with a touch of garlic and fresh parsley. <br>
+                    This comforting pasta dish is ideal for guests looking for a warm, indulgent meal. Its creamy texture and savory flavor make it a timeless favorite for all ages.</p>
+                    <figure>
+                        <img src="https://thescranline.com/wp-content/uploads/2023/05/CHICKEN-ALFREDO-S-01.jpg" alt="Photo Creamy Chicken Alfredo Pasta" width="500">
+                        <figcaption><i>Delicious Creamy Chicken Alfredo Pasta</i></figcaption>
+                    </figure>
+                </article>
+            </article>
+        </section>
+        <section id="order-form">
+            <div>
+            <hr>
+            <h2>Order Form</h2>
+            <form action="" method="post" method="dialog">
+                <h3>Information</h3>
+                <label for="name">Name Order:</label>
+                <input type="text" name="name" id="name" placeholder="Name" required>
+                <br><br>
+                <label for="table">Table Number:</label>
+                <input type="number" name="table" id="table" min="1" max="15" placeholder="Table Number" required>
+                <h3>Order</h3>
+                <label for="item">Select the Food:</label>
+                <select name="item" id="item" required>
+                <option value="fishes">Grilled Salmon with Lemon Butter Sauce</option>
+                <option value="meat">Beef Tenderloin with Red Wine Reduction</option>
+                <option value="pasta">Creamy Chicken Alfredo Pasta</option>
+                </select>
+                <label for="quantity">Quantity</label>
+                <input type="number" name="quantity" id="quantity" min="0" max="10" required>
+                <br><br>
+                <label for="drink">Select the drink</label>
+                <select name="drink" id="drink" required>
+                    <option value="water">Water</option>
+                    <option value="vine">Wine</option>
+                    <option value="beer">Beer</option>
+                    <option value="wine">Coca Cola</option>
+                </select>
+                <label for="quantity">Quantity</label>
+                <input type="number" name="quantity" id="quantity" min="0" max="10" required>
+                <br><br>
+                <label for="drink">Select the drink</label>
+                <select name="drink" id="drink" required>
+                    <option value="water">Water</option>
+                    <option value="vine">Wine</option>
+                    <option value="beer">Beer</option>
+                    <option value="wine">Coca Cola</option>
+                </select>
+                <label for="quantity">Quantity</label>
+                <input type="number" name="quantity" id="quantity" min="0" max="10" required>
+                <br><br>
+                <label for="sides"><b>Select your sides</b></label><br>
+                <input type="checkbox" name="sides" id="sides" value="mashed_potatoes"> Mashed potatoes
+                <input type="checkbox" name="sides" id="sides" value="steamed_vegetables"> Steamed vegetables
+                <input type="checkbox" name="sides" id="sides" value="rice_pilaf"> Rice pilaf
+                <input type="checkbox" name="sides" id="sides" value="french_fries"> French fries
+                <input type="checkbox" name="sides" id="sides" value="garden_sald"> Garden salad
+                <br><br>
+                <label for="opcion_sugar"><b>You want suggar?:</b></label>
+                <input type="radio" name="opcion_sugar" id="opcion_sugar" value="yes" required> Yes
+                <input type="radio" name="opcion_sugar" id="opcion_sugar" value="no" required> No
+                <br>
+                <label for="opcion_sauces"><b>You want sauces?:</b></label>
+                <input type="radio" name="opcion_sauces" id="opcion_sauces" value="yes" required> Yes
+                <input type="radio" name="opcion_sauces" id="opcion_sauces" value="no" required> No
+                <br><br>
+                <label for="special_requests"><b>Do you want anything more?</b></label>
+                <textarea name="special_requests" id="special_requests" maxlength="250" rows="2" cols="25" placeholder="How can i help you?"></textarea>
+                <br><br>
+                <input type="submit" value="Go to Checkout">
+                <br><br>
+                <hr>
+            </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p><b>Made with love by: @skrim</b></p>
+        <p><b>Copyright &copy; 2025 Chicken Soup Restaurant</b></p>
+    </footer>
+</body>
+</html>
